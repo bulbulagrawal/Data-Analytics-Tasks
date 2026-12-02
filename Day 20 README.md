@@ -1,5 +1,3 @@
-# **PHASE 5 — PYTHON FOUNDATIONS (Days 19–21)**
-
 # **Day 20 — Logic & Functions in Python**
 
 DETAILED STUDY NOTES | PYTHON FOR DATA ANALYTICS
