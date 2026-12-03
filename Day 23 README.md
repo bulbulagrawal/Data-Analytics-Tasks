@@ -1,5 +1,3 @@
-# **PHASE 6 — NUMPY + PANDAS (Days 22–25)**
-
 # **Day 23 — Pandas Fundamentals**
 
 Day 23 Learning Notes
